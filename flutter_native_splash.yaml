@@ -1,0 +1,6 @@
+flutter_native_splash:
+  color: "#183b27"
+  android_12:
+    image: "assets/images/app_icon_cropped.png"
+    icon_background_color: "#183b27"
+    color: "#183b27"
